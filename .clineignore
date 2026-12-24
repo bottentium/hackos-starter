@@ -1,0 +1,11 @@
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/package-lock.json
+backend/__pycache__/
+backend/.venv/
+.git/
+*.env*
+*.png
+*.jpg
+*.ico

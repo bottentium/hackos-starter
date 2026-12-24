@@ -1,0 +1,6 @@
+# HackOS Workspace Rules
+- Stack: Next.js (App Router, TypeScript, Tailwind) in /frontend, FastAPI (Python) in /backend, Supabase for DB/Auth.
+- Never hardcode API keys or secrets. Always read from environment variables.
+- Never expose SUPABASE_SECRET_KEY in /frontend. Use NEXT_PUBLIC_* only for public values.
+- Keep changes minimal and scoped to the current task. Do not refactor working files unless asked.
+- Always verify CORS and error handling when adding new FastAPI routes.
